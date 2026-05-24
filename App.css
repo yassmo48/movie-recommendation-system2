@@ -1,0 +1,93 @@
+body {
+
+  margin: 0;
+  
+  font-family: Arial, sans-serif;
+  
+  background: #111;
+  
+  color: white;
+  
+  }
+  
+  .app {
+  
+  text-align: center;
+  
+  padding: 20px;
+  
+  }
+  
+  .search-box {
+  
+  margin: 20px 0;
+  
+  }
+  
+  input {
+  
+  padding: 10px;
+  
+  width: 250px;
+  
+  border: none;
+  
+  border-radius: 5px;
+  
+  }
+  
+  button {
+  
+  padding: 10px 15px;
+  
+  margin-left: 10px;
+  
+  border: none;
+  
+  background: crimson;
+  
+  color: white;
+  
+  border-radius: 5px;
+  
+  cursor: pointer;
+  
+  }
+  
+  .movie-container {
+  
+  display: grid;
+  
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  
+  gap: 20px;
+  
+  margin-top: 30px;
+  
+  }
+  
+  .movie-card {
+  
+  background: #222;
+  
+  padding: 15px;
+  
+  border-radius: 10px;
+  
+  transition: 0.3s;
+  
+  }
+  
+  .movie-card:hover {
+  
+  transform: scale(1.05);
+  
+  }
+  
+  .movie-card img {
+  
+  width: 100%;
+  
+  border-radius: 10px;
+  
+  }
